@@ -1,8 +1,9 @@
-# Engenharia de Software I (20242)
+# Engenharia de Software I (2024)
 # Nome dos integrantes do grupo:
-1) Fulano
-2) Sicrano
-3) Beltrano
+1) William Matheus
+2) Fernando Braghini
+3) Igor Henrique
+4) Bernardo Augusto Caciamani
 
 ## Casos de uso do sistema de reserva de passagens aéreas
 Tabelas com a descrição dos casos de uso
