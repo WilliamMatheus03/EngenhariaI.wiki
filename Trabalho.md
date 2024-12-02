@@ -7,13 +7,11 @@
 
 ## Casos de uso do sistema de reserva de passagens aéreas
 Tabelas com a descrição dos casos de uso
-![Untitled (9)](https://github.com/user-attachments/assets/38f62e44-3eca-4ead-9cdb-ba8d6c9e2de8)
+![Captura de tela 2024-12-02 195758](https://github.com/user-attachments/assets/24c6470b-d92d-4824-9b0f-017ef88bf2ca)
 
 ## Diagrama de casos de uso
 Inserir nesta posição o diagrama de casos de uso em formato JPG.
-[
-![Untitled (7)](https://github.com/user-attachments/assets/78dee415-2c18-47a8-a8c3-9ab3fd757042)
-](url)
+![Untitled (9)](https://github.com/user-attachments/assets/38f62e44-3eca-4ead-9cdb-ba8d6c9e2de8)
 
 
 ## Modelo de Domínio
