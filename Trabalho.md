@@ -10,8 +10,6 @@ Tabelas com a descrição dos casos de uso
 
 [Apresentação 1.pdf](https://github.com/user-attachments/files/17971391/Apresentacao.1.pdf)
 
-Preciso que adicione esta imagem
-
 ## Diagrama de casos de uso
 Inserir nesta posição o diagrama de casos de uso em formato JPG.
 ![image](https://github.com/user-attachments/assets/c5d06f7e-5ebf-4514-92a8-298d01401226)
