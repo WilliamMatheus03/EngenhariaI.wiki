@@ -7,8 +7,7 @@
 
 ## Casos de uso do sistema de reserva de passagens aéreas
 Tabelas com a descrição dos casos de uso
-
-[Apresentacao.1 (1).pdf](https://github.com/user-attachments/files/17984766/Apresentacao.1.1.pdf)
+![Captura de tela 2024-12-02 195758](https://github.com/user-attachments/assets/24c6470b-d92d-4824-9b0f-017ef88bf2ca)
 
 ## Diagrama de casos de uso
 Inserir nesta posição o diagrama de casos de uso em formato JPG.
