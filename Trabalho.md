@@ -27,6 +27,5 @@ Inserir nesta posição o diagrama de atividades em formato JPG.
 
 ## Diagrama de Classes de Implementação
  Inserir nesta posição o diagrama de classes de Implementação em formato JPG.
-![image](https://github.com/user-attachments/assets/501e4f67-2f1e-402b-b54e-44956731630a)
+![Captura de tela 2024-12-02 195252](https://github.com/user-attachments/assets/9ea6c98e-0607-417d-ad22-7c3f576e2972)
 
-![image](https://github.com/user-attachments/assets/9041d4c8-7ec5-47c7-a285-ebd9906ca79e)
