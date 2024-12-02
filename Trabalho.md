@@ -12,7 +12,10 @@ Tabelas com a descrição dos casos de uso
 
 ## Diagrama de casos de uso
 Inserir nesta posição o diagrama de casos de uso em formato JPG.
-![image](https://github.com/user-attachments/assets/c5d06f7e-5ebf-4514-92a8-298d01401226)
+[
+![Untitled (7)](https://github.com/user-attachments/assets/78dee415-2c18-47a8-a8c3-9ab3fd757042)
+](url)
+
 
 ## Modelo de Domínio
 Inserir nesta posição o modelo de domínio em formato JPG.
