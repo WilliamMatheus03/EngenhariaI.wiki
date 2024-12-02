@@ -7,7 +7,7 @@
 
 ## Casos de uso do sistema de reserva de passagens aéreas
 Tabelas com a descrição dos casos de uso
-![Descrição da imagem](Apresentação%201.pdf)
+![Image](Apresentação%201.pdf)
 
 ## Diagrama de casos de uso
 Inserir nesta posição o diagrama de casos de uso em formato JPG.
