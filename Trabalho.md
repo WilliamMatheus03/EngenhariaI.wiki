@@ -22,7 +22,7 @@ Inserir nesta posição o modelo de domínio em formato JPG.
 
 ## Diagrama de Atividades
 Inserir nesta posição o diagrama de atividades em formato JPG.
-![image](https://github.com/user-attachments/assets/e18391d4-530b-4012-9952-1f0357782732)
+![Untitled (8)](https://github.com/user-attachments/assets/2f823e79-bdd0-4fbd-b255-b9c735a1849e)
 
 ## Diagrama de Classes de Implementação
  Inserir nesta posição o diagrama de classes de Implementação em formato JPG.
