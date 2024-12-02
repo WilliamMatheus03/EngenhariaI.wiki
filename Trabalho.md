@@ -18,7 +18,7 @@ Inserir nesta posição o diagrama de casos de uso em formato JPG.
 
 ## Modelo de Domínio
 Inserir nesta posição o modelo de domínio em formato JPG.
-![image](https://github.com/user-attachments/assets/52fb0710-b1e1-4c2d-bd71-c4e09b8535fd)
+![Captura de tela 2024-12-02 193804](https://github.com/user-attachments/assets/b691cc6d-5050-41ac-8f23-3723db3bf880)
 
 ## Diagrama de Atividades
 Inserir nesta posição o diagrama de atividades em formato JPG.
